@@ -9,6 +9,17 @@ An interactive word puzzle that challenges players to
 identify a hidden word through successive guesses and
 visual letter feedback.
 
+## Screenshots
+
+### Starting Screen
+![Starting Screen](screenshots/start-screen.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Victory
+![Victory](screenshots/victory.png)
+
 ## Technologies Used
 
 - Java
