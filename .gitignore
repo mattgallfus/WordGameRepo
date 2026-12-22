@@ -1,0 +1,20 @@
+# Java compiled files and build directories
+*.class
+bin/
+build/
+out/
+target/
+
+# Compiled archives
+*.jar
+
+# Eclipse workspace files
+.metadata/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Log files
+*.log/bin/
